@@ -1,5 +1,5 @@
 {
-  "name": "simple",
+  "name": "gea-mixin-template",
   "version": "0.0.0",
   "description": "Simple Template",
   "main": "./dist/index.cjs",
@@ -22,13 +22,10 @@
     "build:dts": "dts-bundle-generator -o dist/index.d.ts src/index.ts --no-check",
     "prepublishOnly": "pnpm build"
   },
-  "keywords": [
-    "foo"
-  ],
   "publishConfig": {
     "access": "public"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "peerDependencies": {
     "@geajs/core": "^1.5.1",
     "@geastack-community/utils": "^0.1.0"

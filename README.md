@@ -7,4 +7,3 @@
 
 
 This repository serves as a template for how to create and manage a mixin library.
-
