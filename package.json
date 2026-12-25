@@ -17,9 +17,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "pnpm build:js && pnpm build:dts",
-    "build:js": "esbuild src/index.ts --bundle --packages=external --minify --format=cjs --outfile=dist/index.cjs && esbuild src/index.ts --bundle --packages=external --minify --format=esm --outfile=dist/index.js",
-    "build:dts": "dts-bundle-generator -o dist/index.d.ts src/index.ts --no-check",
+    "build": "tsup",
     "prepublishOnly": "pnpm build"
   },
   "publishConfig": {
@@ -32,6 +30,8 @@
   },
   "devDependencies": {
     "@geajs/core": "^1.5.1",
-    "@geastack-community/utils": "^0.1.0"
+    "@geastack-community/utils": "^0.1.0",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3"
   }
 }
